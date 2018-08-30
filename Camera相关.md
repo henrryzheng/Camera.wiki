@@ -5,3 +5,5 @@
 3.[GoogleSamples](https://github.com/googlesamples/)
 
 4.[camera理论基础和工作原理](https://www.cnblogs.com/fjutacm/p/220631977df995512d136e4dbd411951.html)
+
+5.[Android YUV使用总结之Android常用的几种格式：NV21/NV12/YV12/YUV420P的区别](https://blog.csdn.net/zxccxzzxz/article/details/49529787)
